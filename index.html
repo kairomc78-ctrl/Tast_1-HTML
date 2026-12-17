@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+
+<html lang="en">
+    <head>
+        <title>Website</title>
+        <link rel="stylesheet" href="style.css">
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    </head>
+    
+    <body>
+        <nav id="nav">
+            <h2 id="logo">FWHIP</h2>
+            <a href="#bundleCards" class="btn btn-primary" id="navBtn">
+                Check out meals
+            </a>
+        </nav>
+        
+        <section id="screen1">
+            <div id="mainElements">
+                <div id="mainTexts">
+                    <h1 style="color: yellow">Restaurant</h1>
+                    <p style="color: white">The best place to fill your stomach. <br> check out and order foods.</p>
+                </div>
+            </div>
+            
+            <div class="card">
+                <h1>Check out the available food right now!</h1>
+            </div>
+        </section>
+        
+        <section id="screen2">
+            <div id="menuHeading" class="card">
+                <h1>BUNDLE MENU</h1>
+            </div>
+            
+            <div id="menuContent">
+                <ol> 
+                <li>Breakfast Bundle (19$ Total)</li>
+                <li>Lunch Bundle (19.4$ Total)</li>
+                <li>Supper Bundle (18.3$ Total)</li>
+                </ol>
+            </div>
+            
+            <div id="bundleCards" class="container d-flex gap-3">
+                <div class="row g-3">
+                    <div id="breakfast" class="container card col-4 card-bundle">
+                        <div id="breakfastImg">
+                        </div>
+                        <h2>Breakfast bundle</h2>
+                        <p>Full breakfast will be served at right time after your order.</p>
+                        <p>You can choose between non-veg and veg.</p>
+                        <a href="breakfast.html" class="btn btn-success">Order</a>
+                    </div>
+
+                    <div id="lunch" class="container card col-4 card-bundle">
+                        <div id="lunchImg">
+                        </div>
+                        <h2>Lunch bundle</h2>
+                        <p>Entire Lunch will be served at right time after your order.</p>
+                        <p>You can choose between non-veg and veg.</p>
+                        <a href="lunch.html" class="btn btn-success">Order</a>
+                    </div>
+
+                    <div id="supper" class="container card col-4 card-bundle">
+                        <div id="supperImg">
+                        </div>
+                        <h2>Supper bundle</h2>
+                        <p>Entire Supper will be served at right time after your order.</p>
+                        <p>You can choose between non-veg and veg.</p>
+                        <a href="supper.html" class="btn btn-success">Order</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+    </body>
+</html>

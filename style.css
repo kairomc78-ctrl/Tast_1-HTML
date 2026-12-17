@@ -1,0 +1,146 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+#nav {
+    background-color: #003;
+    height: 70px;
+    
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#logo {
+    color: white;
+}
+
+#navBtn {
+    position: absolute;
+    right: 10px
+}
+
+#screen1 {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+    flex-direction: column;
+}
+
+#mainElements {
+    width: 98vw;
+    height: 50vh;
+    position: relative;
+    top: -100px;
+    overflow: hidden;
+    color:  white;
+    
+    display: flex;
+    flex-direction: column;
+    
+    justify-content: center;
+    padding: 30px;
+    box-sizing: border-box;
+    
+    border-radius: 10px;
+}
+
+#mainElements::before {
+    content: "";
+    position: absolute;
+    inset: -10px;
+    
+    background: url(image/restaurant-interior_1127-3394.avif);
+    background-size: cover;
+    background-position: center;
+    
+    filter: blur(2px);
+    z-index: -1;
+}
+
+#mainTexts {
+    transition: 0.4s ease;
+}
+
+#mainTexts:hover {
+    transform: scaleY(1.1);
+}
+
+.card {
+    box-shadow: 0px 10px 20px;
+    justify-content: center;
+    align-items: center;
+}
+
+#screen2 {
+    height: 100vh;
+}
+
+#menuContent {
+    margin-top: 40px
+}
+
+#breakfast {
+    width: 40vw;
+}
+
+#supper {
+    width: 40vw;
+}
+
+#lunch {
+    width: 40vw;
+}
+
+#breakfastImg {
+    margin-top: 10px;
+    
+    background: url(image/breakfast.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    
+    width: 200px;
+    height: 200px;
+}
+
+#supperImg {
+    margin-top: 10px;
+    
+    background: url(image/dinner.avif);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    
+    width: 200px;
+    height: 200px;
+}
+
+#lunchImg {
+    margin-top: 10px;
+    
+    background: url(image/lunch.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    
+    width: 200px;
+    height: 200px;
+}
+
+footer {
+    display: flex;
+    
+    justify-content: center;
+    align-items: center;
+    
+    width: 100vw;
+}
+
+.card-bundle {
+    padding: 10px;
+    border-radius: 10px;
+}
